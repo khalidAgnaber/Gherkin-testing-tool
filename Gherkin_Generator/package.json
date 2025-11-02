@@ -1,0 +1,16 @@
+{
+    "name": "gherkin-generator",
+    "version": "1.0.0",
+    "description": "A tool to generate Gherkin scenarios from a description",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "body-parser": "^1.20.3",
+        "express": "^4.21.2"
+    },
+    "keywords": []
+}

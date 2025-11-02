@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gherkin Test Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Back Button -->
+  <button class="back-button" onclick="location.href='http://localhost:5000'">← Back to Landing Page</button>
+
+  <!-- Page Title -->
+  <h1>Automated Gherkin Testing</h1>
+
+  <!-- Gherkin Test Form -->
+  <form id="testForm">
+    <label for="gherkin">Gherkin Scenario:</label><br />
+    <textarea
+      id="gherkin"
+      name="gherkin"
+      rows="10"
+      cols="50"
+      placeholder="Feature: ...&#10;Scenario: ...&#10;Given I navigate to &quot;https://example.com&quot;&#10;..."
+    ></textarea><br /><br />
+    <button type="submit">Run Test</button>
+  </form>
+
+  <!-- Loading Spinner -->
+  <div id="loading-spinner" class="hidden">
+    <div class="spinner"></div>
+    <p>Running tests, please wait...</p>
+  </div>
+
+  <!-- Test Results -->
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

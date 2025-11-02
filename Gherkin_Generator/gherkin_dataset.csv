@@ -1,0 +1,378 @@
+Plain Language Description;Gherkin Output
+Navigate to the login page, fill in username and password fields, click the submit button, and verify success.;"Feature: Login Functionality
+Scenario: Successful login
+Given I navigate to the login page
+When I fill in the username and password fields
+And I click the submit button
+Then I should see a success message."
+Add an item to the cart, go to the checkout page, and verify the total price.;"Feature: Checkout Functionality
+Scenario: Verify total price
+Given I add an item to the cart
+And I navigate to the checkout page
+Then I should see the total price."
+Search for a product using the search bar and verify that the results match the query.;"Feature: Product Search
+Scenario: Verify search results
+Given I use the search bar to search for a product
+Then I should see results that match the search query."
+Open the settings page, enable notifications, and verify they are enabled.;"Feature: User Registration
+Scenario: Successful registration
+Given I fill out the registration form with valid details
+And I click the submit button
+Then I should see a confirmation message."
+Open the dashboard, select the reports tab, and generate a sales report.;"Feature: Sales Reports
+Scenario: Generate sales report
+Given I open the dashboard
+And I navigate to the reports tab
+When I generate a sales report
+Then I should see the report details."
+Navigate to the password recovery page, enter a valid email, and check for the recovery email.;"Feature: Password Recovery
+Scenario: Recover password
+Given I navigate to the password recovery page
+When I enter a valid email
+Then I should receive a recovery email."
+Enter an invalid username and password on the login page and verify the error message.;"Feature: Login Validation
+Scenario: Invalid login attempt
+Given I navigate to the login page
+When I enter an invalid username and password
+Then I should see an error message."
+Select an item, remove it from the cart, and verify that the cart is empty.;"Feature: Shopping Cart
+Scenario: Remove item from cart
+Given I select an item in the cart
+When I remove the item
+Then I should see the cart is empty."
+Navigate to the login page and verify it loads correctly.;"Feature: Login Page
+Scenario: Verify login page loads
+Given I navigate to the login page
+Then it should load correctly."
+Fill in the username and password fields, then click submit.;"Feature: Login
+Scenario: Submit login form
+Given I fill in the username and password fields
+When I click submit
+Then I should be logged in."
+Search for a product using the search bar and verify the results.;"Feature: Product Search
+Scenario: Verify search results
+Given I search for a product using the search bar
+Then I should see relevant results."
+Add an item to the shopping cart and verify it appears in the cart.;"Feature: Shopping Cart
+Scenario: Add item to cart
+Given I add an item to the shopping cart
+Then it should appear in the cart."
+Remove an item from the shopping cart and verify the cart is empty.;"Feature: Shopping Cart
+Scenario: Remove item from cart
+Given I remove an item from the shopping cart
+Then the cart should be empty."
+Navigate to the settings page and enable notifications.;"Feature: Settings
+Scenario: Enable notifications
+Given I navigate to the settings page
+When I enable notifications
+Then notifications should be enabled."
+Change the language setting on the profile page and verify the changes.;"Feature: Profile
+Scenario: Change language setting
+Given I navigate to the profile page
+When I change the language setting
+Then the language should be updated."
+Navigate to the password recovery page and enter an invalid email.;"Feature: Password Recovery
+Scenario: Invalid email entry
+Given I navigate to the password recovery page
+When I enter an invalid email
+Then I should see an error message."
+Register a new user account with valid details and verify the success message.;"Feature: Registration
+Scenario: Register new account
+Given I fill out the registration form with valid details
+When I submit the form
+Then I should see a success message."
+Generate a sales report from the dashboard and verify the data.;"Feature: Sales Reports
+Scenario: Generate sales report
+Given I navigate to the dashboard
+When I generate a sales report
+Then the report data should be correct."
+Filter results by price on the product search page and verify the results.;"Feature: Product Search
+Scenario: Filter by price
+Given I filter results by price on the product search page
+Then I should see filtered results."
+Attempt to log in with incorrect credentials and verify the error message.;"Feature: Login
+Scenario: Invalid login attempt
+Given I attempt to log in with incorrect credentials
+Then I should see an error message."
+Open a detailed product page and verify all the specifications are visible.;"Feature: Product Details
+Scenario: View product specifications
+Given I open a detailed product page
+Then all the specifications should be visible."
+Complete the checkout process and verify the confirmation email.;"Feature: Checkout
+Scenario: Complete checkout
+Given I complete the checkout process
+Then I should receive a confirmation email."
+Apply a discount code during checkout and verify the reduced total.;"Feature: Checkout
+Scenario: Apply discount code
+Given I apply a discount code during checkout
+Then the total should be reduced."
+Sort products by popularity on the search results page and verify the order.;"Feature: Product Search
+Scenario: Sort by popularity
+Given I sort products by popularity on the search results page
+Then the results should be in order of popularity."
+Upload a profile picture and verify it updates successfully.;"Feature: Profile
+Scenario: Upload profile picture
+Given I upload a profile picture
+Then it should update successfully."
+Navigate to the order history page and verify all past orders are visible.;"Feature: Order History
+Scenario: View past orders
+Given I navigate to the order history page
+Then I should see all past orders."
+Submit a contact form with a valid message and verify the response.;"Feature: Contact Form
+Scenario: Submit valid message
+Given I submit a contact form with a valid message
+Then I should receive a response."
+Update the shipping address on the account page and verify the changes.;"Feature: Account
+Scenario: Update shipping address
+Given I update the shipping address on the account page
+Then the changes should be saved."
+Navigate to the profile page, update the email address, and save changes.;"Feature: Example 1
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Add a product to the wishlist and verify it appears in the wishlist.;"Feature: Example 2
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Filter products by category and verify the displayed results match the filter criteria.;"Feature: Example 3
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Open the settings page, change the language preference to French, and confirm the changes.;"Feature: Example 4
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Select multiple items in the cart and apply a discount coupon.;"Feature: Example 5
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Login to the admin panel, navigate to the user management section, and deactivate a user account.;"Feature: Example 6
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Upload a profile picture on the settings page and verify it appears correctly.;"Feature: Example 7
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Search for a movie by title in the streaming app and verify it appears in the results.;"Feature: Example 8
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Subscribe to a newsletter using the footer form and verify the confirmation email.;"Feature: Example 9
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the password recovery page, enter an incorrect email, and verify the error message.;"Feature: Example 10
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Logout from the application and ensure the session is terminated.;"Feature: Example 11
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Open the help center and search for articles related to privacy policy.;"Feature: Example 12
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Download a file from the dashboard and verify its content matches the expected format.;"Feature: Example 13
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Create a new project in the application and assign it to a team member.;"Feature: Example 14
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Reset the account password using the recovery email and verify successful login.;"Feature: Example 15
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the analytics dashboard and export a report in PDF format.;"Feature: Example 16
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Add a shipping address during checkout and verify it appears in the order summary.;"Feature: Example 17
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Enable two-factor authentication in the account settings and test with an OTP.;"Feature: Example 18
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Change the account password and verify the old password no longer works.;"Feature: Example 19
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Register for an event using the platform and verify the confirmation email.;"Feature: Example 20
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Open a product page and add a review with a 5-star rating.;"Feature: Example 21
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Save a draft of a blog post in the CMS and verify it appears in the drafts list.;"Feature: Example 22
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Upload multiple images to the gallery and confirm they appear in the slideshow.;"Feature: Example 23
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Search for an article by author name and verify the search results.;"Feature: Example 24
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the notifications page and mark all as read.;"Feature: Example 25
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Enable dark mode in the application settings and verify the interface changes.;"Feature: Example 26
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Select a date range in the calendar and verify events within that range appear.;"Feature: Example 27
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Open a message thread in the chat application and reply to the last message.;"Feature: Example 28
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Assign a task to a team member in the project management tool and verify it appears in their tasks list.;"Feature: Example 29
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Check for app updates and verify the current version matches the latest.;"Feature: Example 30
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Submit a contact form with valid details and verify the success message.;"Feature: Example 31
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the promotions page and claim a discount offer.;"Feature: Example 32
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Change the profile visibility to private and verify other users cannot view it.;"Feature: Example 33
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Download an invoice from the orders page and verify its content.;"Feature: Example 34
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Register a new account with a phone number and verify the OTP process.;"Feature: Example 35
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Open a tutorial in the help section and complete all the steps.;"Feature: Example 36
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Search for a location in the map application and add it to favorites.;"Feature: Example 37
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the forum, create a new topic, and verify it appears in the list.;"Feature: Example 38
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Complete a feedback form and verify the thank-you message.;"Feature: Example 39
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Request a refund for an order and verify the confirmation email.;"Feature: Example 40
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Filter tasks by status in the project management tool and verify the results.;"Feature: Example 41
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Export data from the reports section and verify the CSV format.;"Feature: Example 42
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Join a webinar through the platform and verify the link works.;"Feature: Example 43
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Change the theme of the application and verify the changes are applied.;"Feature: Example 44
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Invite a friend using the referral program and verify the bonus is added.;"Feature: Example 45
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the training section and complete a course module.;"Feature: Example 46
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Apply for a job through the platform and verify the application status.;"Feature: Example 47
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Search for recipes by ingredient and verify the results match the search.;"Feature: Example 48
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Update payment details in the account settings and verify the changes.;"Feature: Example 49
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."
+Navigate to the terms and conditions page and confirm its content is correct.;"Feature: Example 50
+Scenario: Automated generation
+Given a plain description
+When the model processes it
+Then a Gherkin syntax is generated."

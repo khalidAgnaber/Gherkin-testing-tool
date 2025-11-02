@@ -1,0 +1,239 @@
+/* General Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    color: #fff;
+    overflow-y: auto; /* Enable vertical scrolling */
+  }
+  
+  /* Title Styling */
+  h1 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin: 20px 0;
+    text-shadow: 2px 4px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  /* Form Styling */
+  form {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 700px;
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    color: #fff;
+    text-align: left;
+  }
+  
+  textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    font-family: 'Arial', sans-serif;
+    resize: none;
+  }
+  
+  /* Button Styling */
+  button {
+    padding: 15px 30px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #28a745, #20c997);
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Result Section */
+  #result {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 700px;
+    width: 90%;
+    color: #fff;
+    overflow-x: auto;
+    text-align: left;
+  }
+  
+  /* Hidden Element */
+  .hidden {
+    display: none !important;
+  }
+  
+  /* Spinner Styles */
+  #loading-spinner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+  
+  .spinner {
+    border: 8px solid #f3f3f3;
+    border-top: 8px solid #4CAF50;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 0.7s linear infinite;
+    margin-bottom: 20px;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  #loading-spinner p {
+    color: #fff;
+    font-size: 1.2rem;
+  }
+  
+  /* Result Summary Styling */
+  .result-summary .count-passed {
+    color: #4CAF50;
+    font-weight: bold;
+  }
+  
+  .result-summary .count-failed {
+    color: #e74c3c;
+    font-weight: bold;
+  }
+  
+  .result-summary .count-skipped {
+    color: #f39c12;
+    font-weight: bold;
+  }
+  
+  /* Feature, Scenario, and Step Styling */
+  .feature, .scenario, .step {
+    margin-bottom: 15px;
+  }
+  
+  .feature > h2, .scenario > h3 {
+    margin: 5px 0;
+    font-weight: 400;
+  }
+  
+  .scenario {
+    margin-left: 20px;
+  }
+  
+  .steps {
+    margin-left: 40px;
+  }
+  
+  .step {
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Step-Specific Coloring */
+  .step-passed:before {
+    content: "✓";
+    color: #4CAF50;
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  .step-failed:before {
+    content: "✗";
+    color: #e74c3c;
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  .step-skipped:before {
+    content: "-";
+    color: #f39c12;
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  .error-message {
+    background: #e74c3c;
+    color: #fff;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .step .error-details {
+    margin-left: 25px;
+    color: #e74c3c;
+    font-size: 0.9em;
+    white-space: pre-wrap;
+  }
+  
+  .no-results {
+    font-style: italic;
+    color: #ddd;
+    text-align: center;
+  }
+  
+  /* Back Button Styling */
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .back-button:hover {
+    background: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  }
+  
